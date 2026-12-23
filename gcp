@@ -1,0 +1,4 @@
+int x=29;
+int y = 105;
+
+int z = x*y;
